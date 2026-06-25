@@ -1,0 +1,5 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+upload.wikimedia.org	TRUE	/	FALSE	1999999999	WMF-Uniq	Njvi-NREXo-Uialpk5POrwIhAAAAAFvdXLAU01Sh0nAyWcZrrwKO9Kpgw9-UxK1P
+upload.wikimedia.org	TRUE	/	FALSE	1999999999	SameSite	None
+
